@@ -1,0 +1,52 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+font-family: Arial, Helvetica, sans-serif;
+background-color: #f4f6f8;
+color: #222;
+padding: 20px;
+}
+.encabezado { text-align: center; margin-bottom: 25px; }
+.encabezado h1 { color: #00594e; }
+.contenedor { max-width: 900px; margin: 0 auto; display: grid; gap: 20px; }
+.tarjeta {
+background-color: #ffffff;
+padding: 20px;
+border-radius: 10px;
+box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+.tarjeta h2 { color: #00594e; margin-bottom: 15px; }
+.boton {
+background-color: #39a900;
+color: #ffffff;
+border: none;
+padding: 12px 20px;
+border-radius: 6px;
+font-size: 16px;
+cursor: pointer;
+}
+.boton:hover { background-color: #2e8700; }
+label { display: block; margin-bottom: 5px; font-weight: bold; }
+input {
+width: 100%;
+padding: 10px;
+margin-bottom: 12px;
+border: 1px solid #ccc;
+border-radius: 6px;
+}
+.salida, .mensaje, .registro { margin-top: 10px; font-size: 15px; }
+.registro {
+background-color: #1e1e1e;
+color: #9cdcfe;
+padding: 12px;
+border-radius: 6px;
+min-height: 80px;
+white-space: pre-wrap;
+}
+.contenedor-hijo {
+background-color: #e3f2fd;
+padding: 25px;
+border-radius: 8px;
+text-align: center;
+}
+.recuadros { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.recuadro { height: 80px; background-color: #dcdcdc; border-radius: 8px; cursor: pointer; }

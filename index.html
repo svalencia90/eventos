@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eventos y Burbujeo - SENA</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+
+    <header class="encabezado">
+      <h1>Eventos y Burbujeo en JavaScript</h1>
+      <p>Práctica de front-end - SENA</p>
+    </header>
+
+    <main class="contenedor">
+
+      <section class="tarjeta">
+        <h2>1. Evento click</h2>
+        <button id="boton-color" class="boton">Cambiar color de fondo</button>
+      </section>
+
+      <section class="tarjeta">
+        <h2>2. Evento keydown</h2>
+        <label for="campo-texto">Escribe una tecla:</label>
+        <input type="text" id="campo-texto" placeholder="Presiona una tecla" />
+        <p id="salida-tecla" class="salida"></p>
+      </section>
+      
+      <section class="tarjeta">
+        <h2>3. Validación de formulario</h2>
+        <form id="formulario">
+          <label for="nombre">Nombre:</label>
+          <input type="text" id="nombre" />
+          <label for="apellido">Apellido:</label>
+          <input type="text" id="apellido" />
+          <button type="submit" class="boton">Enviar</button>
+        </form>
+        <p id="mensaje-formulario" class="mensaje"></p>
+      </section>
+
+      <section class="tarjeta">
+        <h2>4. Burbujeo de eventos</h2>
+        <div id="contenedor-burbujeo" class="contenedor-hijo">
+          <button id="boton-burbujeo" class="boton">Haz clic aquí</button>
+        </div>
+        <pre id="registro-burbujeo" class="registro"></pre>
+      </section>
+
+      <section class="tarjeta">
+        <h2>5. Delegación de eventos</h2>
+        <p>Haz clic en cualquier recuadro para cambiar su color.</p>
+        <div id="contenedor-recuadros" class="recuadros">
+          <div class="recuadro"></div>
+          <div class="recuadro"></div>
+          <div class="recuadro"></div>
+          <div class="recuadro"></div>
+          <div class="recuadro"></div>
+          <div class="recuadro"></div>
+          <div class="recuadro"></div>
+          <div class="recuadro"></div>
+        </div>
+      </section>
+
+      <input type="text" id="nueva-tarea" placeholder="Escriba una tarea"/>
+      <button id="agregar-tarea" class="boton">Agregar tarea</button>
+      <ul id="lista-tareas"></ul>
+
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
